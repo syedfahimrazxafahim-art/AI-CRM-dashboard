@@ -1,0 +1,7 @@
+
+@import "tailwindcss";
+
+/* All buttons show pointer cursor */
+button {
+  cursor: pointer;
+}
